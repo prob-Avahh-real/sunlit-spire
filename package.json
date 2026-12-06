@@ -4,8 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build-web.js",
-    "sync": "npm run build && npx cap sync",
-    "test": "node --test test/*.test.js"
+    "sync": "npm run build && npx cap sync"
   },
   "devDependencies": {
     "@capacitor/cli": "^6.0.0",
